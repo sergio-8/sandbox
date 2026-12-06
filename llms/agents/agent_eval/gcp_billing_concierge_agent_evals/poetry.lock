@@ -1052,14 +1052,14 @@ urllib3 = ["packaging", "urllib3"]
 
 [[package]]
 name = "google-cloud-aiplatform"
-version = "2.9.0"
+version = "2.11.0"
 description = "Vertex AI API client library"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "google_cloud_aiplatform-2.9.0-py2.py3-none-any.whl", hash = "sha256:2cbe65abbe7c229b6bf8d48ec0c9e449b3f7053e26da2be9d59d6eb5e3bf25c8"},
-    {file = "google_cloud_aiplatform-2.9.0.tar.gz", hash = "sha256:054b6cb76b5e22bad2265e28f15233cec0e153a50c93fb26fe1b28eafc4740b0"},
+    {file = "google_cloud_aiplatform-2.11.0-py2.py3-none-any.whl", hash = "sha256:5802b9579a425a5b4f1ec630b92050f64b726b554bdf35953344651a0c6e395e"},
+    {file = "google_cloud_aiplatform-2.11.0.tar.gz", hash = "sha256:e504fec4e72cfa7011ed01b2064596c46d6bf40adee82e347ff52ab8c0fe79de"},
 ]
 
 [package.dependencies]
