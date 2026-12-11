@@ -795,16 +795,16 @@ files = [
 
 [[package]]
 name = "filelock"
-version = "4.2.10"
+version = "4.3.0"
 description = "A platform independent file lock."
 optional = false
 python-versions = ">=3.11"
-groups = ["main"]
-markers = "python_version < \"3.15\""
+groups = ["main", "dev"]
 files = [
-    {file = "filelock-4.2.10-py3-none-any.whl", hash = "sha256:9479aaeb4db20b5a53e3da28493edd24720b66b8a0b84030aa56ccdf243d6857"},
-    {file = "filelock-4.2.10.tar.gz", hash = "sha256:fcc3c0cb8bfe7f4b3bb0e231c04b15dbad068cb3c2515f343d8fde4dce93bd5d"},
+    {file = "filelock-4.3.0-py3-none-any.whl", hash = "sha256:f933f39f7e01249a4a49b9abab30edc6d4b874624c3de5dd0b0d137aa8adb979"},
+    {file = "filelock-4.3.0.tar.gz", hash = "sha256:143407310acf479e82d88068e3b9a6486f45fb410c0ed8729fe7359eaabeb6f1"},
 ]
+markers = {main = "python_version < \"3.15\""}
 
 [[package]]
 name = "frozenlist"
@@ -1052,14 +1052,14 @@ urllib3 = ["packaging", "urllib3"]
 
 [[package]]
 name = "google-cloud-aiplatform"
-version = "2.9.0"
+version = "2.11.0"
 description = "Vertex AI API client library"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "google_cloud_aiplatform-2.9.0-py2.py3-none-any.whl", hash = "sha256:2cbe65abbe7c229b6bf8d48ec0c9e449b3f7053e26da2be9d59d6eb5e3bf25c8"},
-    {file = "google_cloud_aiplatform-2.9.0.tar.gz", hash = "sha256:054b6cb76b5e22bad2265e28f15233cec0e153a50c93fb26fe1b28eafc4740b0"},
+    {file = "google_cloud_aiplatform-2.11.0-py2.py3-none-any.whl", hash = "sha256:5802b9579a425a5b4f1ec630b92050f64b726b554bdf35953344651a0c6e395e"},
+    {file = "google_cloud_aiplatform-2.11.0.tar.gz", hash = "sha256:e504fec4e72cfa7011ed01b2064596c46d6bf40adee82e347ff52ab8c0fe79de"},
 ]
 
 [package.dependencies]
